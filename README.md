@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Ali Kazmi</h1>
 
-<h3 align="center">AI Engineer | Agentic AI & Automation | Machine Learning | Computer Vision | BCI</h3>
+<h3 align="center">AI Manager | Agentic AI & Automation | Machine Learning | Computer Vision | BCI</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Engineer-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Manager-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Agentic%20AI-n8n-ff6d5a?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Computer%20Vision-Deep%20Learning-0A66C2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/BCI-EEG-2ea44f?style=for-the-badge" />
@@ -27,7 +27,7 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 - 🎙️ Develop **AI Receptionist** solutions that handle calls, inquiries, and bookings
 - 🏥 Create **healthcare chatbots** that make patient communication faster and easier
 - 📊 Develop AI-powered business applications, including an **AI Accounting Assistant**
-- 💇‍♀️ Create AI automation solutions for businesses, such as **Diana Beauty Salon**
+- 💇‍♀️ Create AI automation solutions for businesses, such as **Diana Beauty Salon** and **Almayar**
 - 🧩 Lead teams and translate business needs into production-ready AI products
 
 ---
@@ -43,6 +43,7 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 | 🎙️ **AI Receptionist** | AI receptionist that handles customer inquiries, bookings, and call/message routing 24/7 | LLMs, n8n, Twilio, APIs |
 | 🧾 **AI Accounting Assistant** | AI assistant that automates accounting workflows | LLMs, Automation, APIs |
 | 💇‍♀️ **Diana Beauty Salon** | AI-powered solution that streamlines bookings and customer communication for a beauty salon | LLMs, n8n, Twilio, APIs |
+| 🏢 **Almayar** | AI-powered business solution that automates workflows and customer communication | LLMs, n8n, APIs |
 
 ---
 
