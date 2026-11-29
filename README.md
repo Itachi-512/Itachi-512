@@ -1,4 +1,4 @@
-<!--<h1 align="center">Hi 👋, I'm [Ali Kazmi]</h1>
+<h1 align="center">Hi 👋, I'm Ali Kazmi</h1>
 
 <h3 align="center">AI Manager | Agentic AI & Automation | Machine Learning | Computer Vision | BCI</h3>
 
@@ -13,7 +13,7 @@
 
 ## 🧠 About Me
 
-I'm an **Artificial Intelligence graduate** passionate about building intelligent systems that solve real-world problems. My interests span **Machine Learning, Deep Learning, Computer Vision, Large Language Models (LLMs), AI Agents, and intelligent automation**.
+I'm **Ali Kazmi**, an **Artificial Intelligence graduate** passionate about building intelligent systems that solve real-world problems. My interests span **Machine Learning, Deep Learning, Computer Vision, Large Language Models (LLMs), AI Agents, and intelligent automation**.
 
 Currently, I work as an **AI Manager**, leading the development of AI-powered products and automation solutions. I collaborate with cross-functional teams to turn business requirements into **scalable, production-ready AI solutions**.
 
@@ -37,8 +37,6 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 | 🪪 **Fake ID Detection** | AI-based system for detecting forged IDs, developed during my internship | Computer Vision, ML |
 | 💬 **Zahra** | Intelligent AI chatbot | LLMs, Prompt Engineering, n8n, Twilio |
 | 🧾 **AI Accounting Assistant** | AI assistant that automates accounting workflows | LLMs, Automation, APIs |
-
-> 📌 *Pin your best repositories and add links to each project above.*
 
 ---
 
@@ -119,16 +117,3 @@ I'm always happy to connect with professionals, researchers, and organizations.
 <p align="center">
   <em>💡 "Building intelligent systems that make a real impact."</em>
 </p>
-**Itachi-512/Itachi-512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
