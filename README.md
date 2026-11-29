@@ -27,7 +27,8 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 - 🎙️ Develop **AI Receptionist** solutions that handle calls, inquiries, and bookings
 - 🏥 Create **healthcare chatbots** that make patient communication faster and easier
 - 📊 Develop AI-powered business applications, including an **AI Accounting Assistant**
-- 💇‍♀️ Create AI automation solutions for businesses, such as **Diana Beauty Salon** and **Almayar**
+- ⚙️ Create AI automation solutions for businesses, such as **Almayar**
+- 🌐 Build responsive business websites with WhatsApp booking, such as **Diana Beauty Salon**
 - 🧩 Lead teams and translate business needs into production-ready AI products
 
 ---
@@ -42,7 +43,7 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 | 🏥 **Medi Bot** | Healthcare chatbot that answers patient questions and supports appointment and clinic inquiries | LLMs, Prompt Engineering, n8n, Twilio |
 | 🎙️ **AI Receptionist** | AI receptionist that handles customer inquiries, bookings, and call/message routing 24/7 | LLMs, n8n, Twilio, APIs |
 | 🧾 **AI Accounting Assistant** | AI assistant that automates accounting workflows | LLMs, Automation, APIs |
-| 💇‍♀️ **Diana Beauty Salon** | AI-powered solution that streamlines bookings and customer communication for a beauty salon | LLMs, n8n, Twilio, APIs |
+| 💇‍♀️ **Diana Beauty Salon** | Responsive salon website with an interactive WhatsApp booking system | HTML, CSS, JavaScript, WhatsApp |
 | 🏢 **Almayar** | AI-powered business solution that automates workflows and customer communication | LLMs, n8n, APIs |
 
 ---
@@ -53,6 +54,9 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 
 **AI / ML**
 
@@ -65,6 +69,7 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-009688?style=flat-square)
 
 **Core Areas**
