@@ -1,6 +1,6 @@
 <h1 align="center">Hi 👋, I'm Ali Kazmi</h1>
 
-<h3 align="center">AI Manager | Agentic AI & Automation | Machine Learning | Computer Vision | BCI</h3>
+<h3 align="center">AI Engineer | Agentic AI & Automation | Machine Learning | Computer Vision | BCI</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/AI-Manager-blueviolet?style=for-the-badge" />
