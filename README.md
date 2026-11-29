@@ -23,8 +23,11 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 
 - 🤖 Design and deploy **AI agents** using **n8n**
 - 📞 Integrate communication platforms such as **Twilio** and other APIs
-- 💬 Build intelligent chatbots, including **Zahra**
+- 💬 Build intelligent chatbots, including **Zahra** and **Medi Bot**
+- 🎙️ Develop **AI Receptionist** solutions that handle calls, inquiries, and bookings
+- 🏥 Create **healthcare chatbots** that make patient communication faster and easier
 - 📊 Develop AI-powered business applications, including an **AI Accounting Assistant**
+- 💇‍♀️ Create AI automation solutions for businesses, such as **Diana Beauty Salon**
 - 🧩 Lead teams and translate business needs into production-ready AI products
 
 ---
@@ -36,7 +39,10 @@ Currently, I work as an **AI Manager**, leading the development of AI-powered pr
 | 🧠 **BrainTech** | AI-powered web platform for EEG signal analysis (Final Year Project) | Python, Signal Processing, ML, Web |
 | 🪪 **Fake ID Detection** | AI-based system for detecting forged IDs, developed during my internship | Computer Vision, ML |
 | 💬 **Zahra** | Intelligent AI chatbot | LLMs, Prompt Engineering, n8n, Twilio |
+| 🏥 **Medi Bot** | Healthcare chatbot that answers patient questions and supports appointment and clinic inquiries | LLMs, Prompt Engineering, n8n, Twilio |
+| 🎙️ **AI Receptionist** | AI receptionist that handles customer inquiries, bookings, and call/message routing 24/7 | LLMs, n8n, Twilio, APIs |
 | 🧾 **AI Accounting Assistant** | AI assistant that automates accounting workflows | LLMs, Automation, APIs |
+| 💇‍♀️ **Diana Beauty Salon** | AI-powered solution that streamlines bookings and customer communication for a beauty salon | LLMs, n8n, Twilio, APIs |
 
 ---
 
