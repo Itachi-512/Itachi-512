@@ -3,7 +3,7 @@
 <h3 align="center">AI Engineer | Agentic AI & Automation | Machine Learning | Computer Vision | BCI</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI-Manager-blueviolet?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/AI-Engineer-blueviolet?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Agentic%20AI-n8n-ff6d5a?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Computer%20Vision-Deep%20Learning-0A66C2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/BCI-EEG-2ea44f?style=for-the-badge" />
